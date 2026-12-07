@@ -1,9 +1,94 @@
 
-
-**Markdown**
-## 2.Ndertimi i breadboardit
-*breadboard perbehet nga* 
-- **vrima per vendosjen e komponenteve**
-- **Linja pozitive(+)**
-- **Linja negative(-)**
-- **kontakte metalike te brendshme**
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "878caf88",
+   "metadata": {},
+   "source": [
+    "# LAB01 – Markdown\n",
+    "\n",
+    "**Lënda:** Elektronikë  \n",
+    "**Tema:** Markdown dhe ndërtimi i breadboardit\n",
+    "\n",
+    "## 1. Qëllimi i laboratorit\n",
+    "Të përdoret Markdown për të organizuar dhe dokumentuar përmbajtjen e laboratorit në një Jupyter Notebook."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "b9e596dd",
+   "metadata": {},
+   "source": [
+    "## 2. Markdown\n",
+    "Markdown është një mënyrë e thjeshtë për të formatuar tekstin. Në Jupyter Notebook përdoret në qelizat e tipit **Markdown** për të krijuar tituj, lista dhe tekst të theksuar."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a499750b",
+   "metadata": {},
+   "source": [
+    "### Shembuj të sintaksës Markdown\n",
+    "\n",
+    "- `# Titull` – titull kryesor\n",
+    "- `## Nëntitull` – nëntitull\n",
+    "- `**tekst**` – tekst i trashë\n",
+    "- `*tekst*` – tekst italic\n",
+    "- `- element` – listë me pika\n",
+    "\n",
+    "**Shembull:**\n",
+    "\n",
+    "- Komponenti 1\n",
+    "- Komponenti 2\n",
+    "- Komponenti 3"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "52807811",
+   "metadata": {},
+   "source": [
+    "## 3. Ndërtimi i breadboardit\n",
+    "\n",
+    "*Breadboardi përbëhet nga:*\n",
+    "\n",
+    "- **Vrima për vendosjen e komponentëve**\n",
+    "- **Linja pozitive (+)**\n",
+    "- **Linja negative (−)**\n",
+    "- **Kontaktet metalike të brendshme**"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a3198733",
+   "metadata": {},
+   "source": [
+    "## 4. Përmbledhje\n",
+    "Në këtë laborator u përdor Markdown për të strukturuar tekstin në Jupyter Notebook. U dokumentuan gjithashtu pjesët kryesore të breadboardit, sipas materialit të laboratorit."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "38dba088",
+   "metadata": {},
+   "source": [
+    "## 5. Përfundim\n",
+    "Markdown ndihmon në paraqitjen e qartë dhe të organizuar të informacionit në një Jupyter Notebook. Dokumentimi i pjesëve të breadboardit me lista dhe tekst të theksuar e bën raportin më të lexueshëm."
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "name": "python",
+   "version": "3"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
